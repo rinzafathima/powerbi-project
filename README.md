@@ -1,4 +1,4 @@
-# Company Reputation & Job Market Dashboard
+# TOP 10000 COMPANIES
 
 A three-page Power BI report on how companies are rated and reviewed by employees, and how jobs, interviews and ratings vary across companies and sectors. The data appears to come from AmbitionBox, based on the source file name.
 
